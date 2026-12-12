@@ -87,7 +87,6 @@ class TransferServiceTest {
     @Test
     void testTransferFromAccountNotFound() {
         when(accountRepository.findById(999L)).thenReturn(Optional.empty());
-        when(accountRepository.findById(2L)).thenReturn(Optional.of(toAccount));
 
         assertThrows(AccountNotFoundException.class, 
             () -> transferService.transfer(999L, 2L, 100.0));

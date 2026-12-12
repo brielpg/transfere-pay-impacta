@@ -32,7 +32,7 @@ public class AccountController {
     }
 
     @GetMapping("/{id}/balance")
-    public ResponseEntity<Map<String, Double>> getBalance(@PathVariable Long id) {
+    public ResponseEntity<Map<String, Object>> getBalance(@PathVariable Long id) {
         Double balance = accountService.getBalance(id);
         return ResponseEntity.ok(Map.of("accountId", id, "balance", balance));
     }

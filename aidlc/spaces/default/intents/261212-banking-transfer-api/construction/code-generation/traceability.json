@@ -11,8 +11,8 @@
     { "id": "FR2.4", "status": "OK", "target": "src/main/java/com/bank/service/TransferService.java" },
     { "id": "FR2.5", "status": "OK", "target": "src/main/java/com/bank/service/TransferService.java" },
     { "id": "FR2.6", "status": "OK", "target": "src/main/java/com/bank/model/Transaction.java" },
-    { "id": "NFR1", "status": "OK", "target": "src/main/java/com/bank/controller/" },
+    { "id": "NFR1", "status": "OK", "target": "src/main/java/com/bank/controller/AccountController.java" },
     { "id": "NFR2", "status": "OK", "target": "src/main/resources/application.properties" },
-    { "id": "NFR3", "status": "OK", "target": "N/A - sem autenticação para protótipo" }
+    { "id": "NFR3", "status": "N/A", "target": "Sem requisito de autenticação para este protótipo (fora de escopo)" }
   ]
 }
