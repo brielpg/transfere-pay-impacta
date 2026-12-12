@@ -1,0 +1,18 @@
+{
+  "stage": "code-generation",
+  "upstream_ids": ["FR1", "FR1.1", "FR1.2", "FR1.3", "FR2", "FR2.1", "FR2.2", "FR2.3", "FR2.4", "FR2.5", "FR2.6", "NFR1", "NFR2", "NFR3"],
+  "coverage": [
+    { "id": "FR1.1", "status": "OK", "target": "src/main/java/com/bank/model/Account.java" },
+    { "id": "FR1.2", "status": "OK", "target": "src/main/java/com/bank/model/Account.java" },
+    { "id": "FR1.3", "status": "OK", "target": "src/main/java/com/bank/controller/AccountController.java" },
+    { "id": "FR2.1", "status": "OK", "target": "src/main/java/com/bank/controller/TransferController.java" },
+    { "id": "FR2.2", "status": "OK", "target": "src/main/java/com/bank/service/TransferService.java" },
+    { "id": "FR2.3", "status": "OK", "target": "src/main/java/com/bank/service/TransferService.java" },
+    { "id": "FR2.4", "status": "OK", "target": "src/main/java/com/bank/service/TransferService.java" },
+    { "id": "FR2.5", "status": "OK", "target": "src/main/java/com/bank/service/TransferService.java" },
+    { "id": "FR2.6", "status": "OK", "target": "src/main/java/com/bank/model/Transaction.java" },
+    { "id": "NFR1", "status": "OK", "target": "src/main/java/com/bank/controller/" },
+    { "id": "NFR2", "status": "OK", "target": "src/main/resources/application.properties" },
+    { "id": "NFR3", "status": "OK", "target": "N/A - sem autenticação para protótipo" }
+  ]
+}
